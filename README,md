@@ -1,0 +1,16 @@
+# Smart Home AI System 🔐
+
+A multifunctional AI-powered smart home assistant integrating:
+
+- 🎤 Voice Control (Speech Recognition)
+- 😐 Emotion Detection using Webcam
+- 💨 Gas Leak Detection
+- ⚡ Window & Power Control GUI
+- 🚨 Emergency Email Alerts
+- 📊 Central Dashboard
+
+## How to Run
+
+1. Install requirements:
+   ```bash
+   pip install -r requirements.txt

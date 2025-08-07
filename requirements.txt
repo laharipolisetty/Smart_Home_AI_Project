@@ -1,0 +1,5 @@
+opencv-python
+deepface
+speechrecognition
+pyttsx3
+pyaudio
